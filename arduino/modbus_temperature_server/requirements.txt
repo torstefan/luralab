@@ -1,0 +1,2 @@
+# Python requirements for testing the Modbus temperature server
+pymodbus>=3.0.0
